@@ -70,3 +70,9 @@ Take screenshots after running the application showing:
 4. Admission date, ailment and doctor reports.
 5. MySQL `SELECT * FROM patients;` output.
 6. Doctor count report.
+
+
+
+
+live link --
+https://hospitalmanagementsystem-production-726c2ca1.up.railway.app/
