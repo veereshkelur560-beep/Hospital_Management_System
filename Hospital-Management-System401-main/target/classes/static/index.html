@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hospital Management System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-dark bg-primary"><div class="container"><span class="navbar-brand mb-0 h1">Hospital Management System</span></div></nav>
+<main class="container py-4">
+  <div id="alertArea"></div>
+  <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+    <div><h2 class="h4 mb-1">Patient Records</h2><p class="text-muted mb-0">Add, update, search and manage patient admissions.</p></div>
+    <button class="btn btn-primary" id="newPatientBtn">+ Add Patient</button>
+  </div>
+  <section class="card shadow-sm mb-4"><div class="card-body">
+    <h3 class="h6">Patient details</h3>
+    <form id="patientForm" class="row g-3">
+      <input type="hidden" id="patientId">
+      <div class="col-md-4"><label class="form-label" for="patientName">Patient name</label><input class="form-control" id="patientName" maxlength="100" required></div>
+      <div class="col-md-2"><label class="form-label" for="age">Age</label><input class="form-control" id="age" type="number" min="0" max="120" required></div>
+      <div class="col-md-2"><label class="form-label" for="gender">Gender</label><select class="form-select" id="gender" required><option value="">Choose...</option><option>Male</option><option>Female</option><option>Other</option></select></div>
+      <div class="col-md-4"><label class="form-label" for="admissionDate">Admission date</label><input class="form-control" id="admissionDate" type="date" required></div>
+      <div class="col-md-6"><label class="form-label" for="ailment">Ailment</label><input class="form-control" id="ailment" maxlength="255" required></div>
+      <div class="col-md-6"><label class="form-label" for="assignedDoctor">Assigned doctor</label><input class="form-control" id="assignedDoctor" maxlength="100" required></div>
+      <div class="col-12"><button class="btn btn-success" type="submit" id="saveBtn">Save patient</button> <button class="btn btn-outline-secondary" type="reset" id="cancelBtn">Clear</button></div>
+    </form>
+  </div></section>
+  <section class="card shadow-sm mb-4"><div class="card-body">
+    <h3 class="h6">Reports and filters</h3>
+    <div class="row g-2 align-items-end">
+      <div class="col-md-3"><label class="form-label" for="startDate">Admission from</label><input class="form-control" type="date" id="startDate"></div>
+      <div class="col-md-3"><label class="form-label" for="endDate">Admission to</label><input class="form-control" type="date" id="endDate"></div>
+      <div class="col-md-2"><button class="btn btn-outline-primary w-100" id="dateReportBtn">Date report</button></div>
+      <div class="col-md-2"><label class="form-label" for="ailmentFilter">Ailment keyword</label><input class="form-control" id="ailmentFilter" placeholder="e.g. fever"></div>
+      <div class="col-md-2"><button class="btn btn-outline-primary w-100" id="ailmentReportBtn">Search ailment</button></div>
+      <div class="col-md-3"><label class="form-label" for="doctorFilter">Doctor name</label><input class="form-control" id="doctorFilter" placeholder="Doctor name"></div>
+      <div class="col-md-2"><button class="btn btn-outline-primary w-100" id="doctorReportBtn">Doctor report</button></div>
+      <div class="col-md-2"><button class="btn btn-outline-dark w-100" id="doctorCountsBtn">Doctor counts</button></div>
+      <div class="col-md-2"><button class="btn btn-secondary w-100" id="allBtn">Show all</button></div>
+    </div>
+    <div id="reportSummary" class="mt-3"></div>
+  </div></section>
+  <section class="card shadow-sm"><div class="card-body">
+    <div class="d-flex justify-content-between align-items-center mb-3"><h3 class="h6 mb-0">Patients</h3><span class="badge text-bg-primary" id="recordCount">0 records</span></div>
+    <div class="table-responsive"><table class="table table-striped table-hover align-middle">
+      <thead><tr><th>ID</th><th>Name</th><th>Age</th><th>Gender</th><th>Admission</th><th>Ailment</th><th>Doctor</th><th>Actions</th></tr></thead>
+      <tbody id="patientTable"><tr><td colspan="8" class="text-center text-muted">Loading...</td></tr></tbody>
+    </table></div>
+  </div></section>
+</main>
+<script src="js/app.js"></script>
+</body></html>
