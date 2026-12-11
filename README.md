@@ -70,6 +70,12 @@ Take screenshots after running the application showing:
 4. Admission date, ailment and doctor reports.
 5. MySQL `SELECT * FROM patients;` output.
 6. Doctor count report.
+## screenshots
+<img width="1863" height="857" alt="image" src="https://github.com/user-attachments/assets/01113ce8-06af-4e7f-a0a1-935733bd2309" />
+<img width="1716" height="330" alt="image" src="https://github.com/user-attachments/assets/ab49cb0f-a0da-46f7-9984-0100183c53b2" />
+<img width="1677" height="250" alt="image" src="https://github.com/user-attachments/assets/a65beb67-79d7-485a-8304-b805a5937979" />
+
+
 
 
 
